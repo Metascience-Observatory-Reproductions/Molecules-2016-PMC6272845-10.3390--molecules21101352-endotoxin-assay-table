@@ -1,0 +1,22 @@
+row,Sample Name,Reaction Time (s) 1,Reaction Time (s) 2,Coefficient of Variation (%),Recovery (%),Contained (EU/mL)
+1,4% SHL injection,2708,2729,-,75.85,<0.01
+2,20% SHL injection,2139,2128,0.36,114.34,0.0103
+3,100% SHL injection,1766,1799,1.31,132.60,0.0274
+4,4% YXC injection,2698,2675,-,109.78,<0.01
+5,20% YXC injection,2098,2233,4.41,75.85,0.0095
+6,100% YXC injection,1714,1757,1.75,114.34,0.0317
+7,4% paclitaxel injection,2757,2729,-,120.69,<0.01
+8,20% paclitaxel injection,2478,2491,-,114.54,<0.01
+9,100% paclitaxel injection,2209,2157,1.68,93.93,0.0091
+10,4% levofloxacin injection,2641,2673,-,105.88,<0.01
+11,20% levofloxacin injection,2765,2770,-,84.25,<0.01
+12,100% levofloxacin injection,2174,2141,1.08,117.77,0.0097
+13,4% diammonium glycyrrhizinate injection,2575,2589,-,77.06,<0.01
+14,20% diammonium glycyrrhizinate injection,2187,2120,2.20,78.62,0.0098
+15,100% diammonium glycyrrhizinate injection,1944,2006,2.22,83.81,0.0157
+16,4% toad venom injection,1880,1926,1.74,109.76,0.0195
+17,20% toad venom injection,2029,1934,3.37,94.97,0.0162
+18,100% toad venom injection,2001,2056,1.94,85.83,0.0141
+19,4% amiodarone hydrochloride injection,2209,2272,1.98,118.82,<0.01
+20,20% amiodarone hydrochloride injection,2019,2090,2.46,87.18,0.0133
+21,100% amiodarone hydrochloride injection,2069,2329,-,88.96,0.0097

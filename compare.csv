@@ -1,0 +1,16 @@
+row,Sample Name,draw,Recovery (%)_published,Recovery (%)_generated,Recovery (%)_diff
+1,4% SHL injection,21,75.85,75.85026154629932,-2.62e-04
+2,20% SHL injection,22,114.34,114.34477302657683,-4.77e-03
+3,100% SHL injection,23,132.60,132.6047057832945,-4.71e-03
+4,4% YXC injection,24,109.78,109.77787540623575,2.12e-03
+5,20% YXC injection,21,75.85,75.85026154629932,-2.62e-04
+6,100% YXC injection,22,114.34,114.34477302657683,-4.77e-03
+7,4% paclitaxel injection,25,120.69,120.69386019835719,-3.86e-03
+8,20% paclitaxel injection,26,114.54,114.53770266766479,2.30e-03
+9,100% paclitaxel injection,27,93.93,93.93118150427969,-1.18e-03
+10,4% levofloxacin injection,28,105.88,105.87742934193317,2.57e-03
+11,20% levofloxacin injection,29,84.25,84.25434392482724,-4.34e-03
+12,100% levofloxacin injection,30,117.77,117.76791263515281,2.09e-03
+13,4% diammonium glycyrrhizinate injection,31,77.06,77.058597860617,1.40e-03
+14,20% diammonium glycyrrhizinate injection,32,78.62,78.6225908366394,-2.59e-03
+15,100% diammonium glycyrrhizinate injection,33,83.81,83.81002611150251,-2.61e-05
